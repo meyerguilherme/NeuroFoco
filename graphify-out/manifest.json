@@ -1,0 +1,92 @@
+{
+  "produtos/gerar-pdfs.sh": {
+    "mtime": 1796944120.8476872,
+    "seen": 1796944373.8112433,
+    "ast_hash": "5dd02c4425df58ec7b2b2cc941f0c6d7",
+    "semantic_hash": ""
+  },
+  "site/app.js": {
+    "mtime": 1796944253.721295,
+    "seen": 1796944373.8112433,
+    "ast_hash": "c728bd0140cb8e54681f7a6d778d20c7",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796944356.849974,
+    "seen": 1796944373.8112433,
+    "ast_hash": "b206664272392faeb61fae20a5a30bfe",
+    "semantic_hash": ""
+  },
+  "marca/perfil.html": {
+    "mtime": 1796943891.6403832,
+    "seen": 1796944373.8112433,
+    "ast_hash": "86a47ba53c21121040258a4f7a675b4e",
+    "semantic_hash": ""
+  },
+  "roteiros/roteiros-reels.md": {
+    "mtime": 1796944346.6961412,
+    "seen": 1796944373.8112433,
+    "ast_hash": "b805fa07dc08f0930ebc221e4fbe2467",
+    "semantic_hash": ""
+  },
+  "site/index.html": {
+    "mtime": 1796944195.3878748,
+    "seen": 1796944373.8112433,
+    "ast_hash": "4bc188f832e0f2d7a2ba90e35f2c7f21",
+    "semantic_hash": ""
+  },
+  "marca/logo-horizontal.svg": {
+    "mtime": 1796943891.5925176,
+    "seen": 1796944373.8112433,
+    "ast_hash": "843b9ec4ff20bbf3595607e710856439",
+    "semantic_hash": ""
+  },
+  "marca/perfil-instagram-tiktok.png": {
+    "mtime": 1796943893.4660697,
+    "seen": 1796944373.8112433,
+    "ast_hash": "118e40bdd465230207b9f8cd49d4a99b",
+    "semantic_hash": ""
+  },
+  "marca/simbolo.svg": {
+    "mtime": 1796943891.5438833,
+    "seen": 1796944373.8112433,
+    "ast_hash": "254edfcddc38eab342c748e0619f5481",
+    "semantic_hash": ""
+  },
+  "site/img/capa-01-metodo-neurofoco-tdah.png": {
+    "mtime": 1796944265.5023487,
+    "seen": 1796944373.8112433,
+    "ast_hash": "8c9235f1e0f2a57fd9cb6886d4a805c7",
+    "semantic_hash": ""
+  },
+  "site/img/capa-02-aprender-do-jeito-autista.png": {
+    "mtime": 1796944270.0971699,
+    "seen": 1796944373.8112433,
+    "ast_hash": "227ad3fd817531256eda38e7d022a6b0",
+    "semantic_hash": ""
+  },
+  "site/img/capa-03-kit-imprimivel.png": {
+    "mtime": 1796944273.881544,
+    "seen": 1796944373.8112433,
+    "ast_hash": "d6c70be9c2013a6791400ed8b7b7258e",
+    "semantic_hash": ""
+  },
+  "site/img/capa-04-guia-escola-parceira.png": {
+    "mtime": 1796944277.776667,
+    "seen": 1796944373.8112433,
+    "ast_hash": "fcd19e9c72e2b6cdd0cfadd218091d3b",
+    "semantic_hash": ""
+  },
+  "site/img/favicon.svg": {
+    "mtime": 1796943893.8823974,
+    "seen": 1796944373.8112433,
+    "ast_hash": "254edfcddc38eab342c748e0619f5481",
+    "semantic_hash": ""
+  },
+  "site/img/logo-horizontal.svg": {
+    "mtime": 1796943893.9364905,
+    "seen": 1796944373.8112433,
+    "ast_hash": "843b9ec4ff20bbf3595607e710856439",
+    "semantic_hash": ""
+  }
+}

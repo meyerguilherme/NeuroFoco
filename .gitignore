@@ -1,0 +1,7 @@
+# E-books pagos: NÃO vão para o GitHub enquanto o repositório for público
+produtos/pdf/
+produtos/fontes/0*.html
+graphify-out/cache/
+node_modules/
+.vercel
+.env*
