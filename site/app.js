@@ -2,9 +2,8 @@
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
-// nav com borda ao rolar
-const nav = $('.nav');
-addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 10), { passive: true });
+// LINK DO MERCADO PAGO: cole aqui quando o checkout estiver pronto e todos os botões de compra passam a usá-lo
+const CHECKOUT_URL = '';
 
 // cartões que viram
 $$('.flip').forEach(b => b.addEventListener('click', () => b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true')));
@@ -50,7 +49,8 @@ function confete() {
   }
 }
 
-// checkout: link do Mercado Pago entra aqui quando estiver pronto
-$$('[data-checkout]').forEach(a => a.addEventListener('click', e => {
-  if (a.getAttribute('href') === '#') { e.preventDefault(); alert('Checkout do Mercado Pago em configuração. Em breve!'); }
-}));
+// botões de compra: sem link ainda, os do topo levam ao bloco de compra
+$$('[data-checkout]').forEach(a => {
+  if (CHECKOUT_URL) { a.href = CHECKOUT_URL; return; }
+  if (a.closest('#comprar')) a.addEventListener('click', e => { e.preventDefault(); alert('Checkout do Mercado Pago em configuração. Em breve!'); });
+});

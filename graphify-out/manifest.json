@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "site/app.js": {
-    "mtime": 1796944253.721295,
-    "seen": 1796944373.8112433,
-    "ast_hash": "c728bd0140cb8e54681f7a6d778d20c7",
+    "mtime": 1796949980.3570685,
+    "seen": 1796950045.9273162,
+    "ast_hash": "c8aac3f3affcbbdae60d36f15787e362",
     "semantic_hash": ""
   },
   "README.md": {
@@ -18,9 +18,9 @@
     "semantic_hash": ""
   },
   "marca/perfil.html": {
-    "mtime": 1796943891.6403832,
-    "seen": 1796944373.8112433,
-    "ast_hash": "86a47ba53c21121040258a4f7a675b4e",
+    "mtime": 1796949791.6093433,
+    "seen": 1796950045.9273162,
+    "ast_hash": "fd08ac354900fc004aad19d826dd6da3",
     "semantic_hash": ""
   },
   "roteiros/roteiros-reels.md": {
@@ -30,63 +30,69 @@
     "semantic_hash": ""
   },
   "site/index.html": {
-    "mtime": 1796944195.3878748,
-    "seen": 1796944373.8112433,
-    "ast_hash": "4bc188f832e0f2d7a2ba90e35f2c7f21",
-    "semantic_hash": ""
-  },
-  "marca/logo-horizontal.svg": {
-    "mtime": 1796943891.5925176,
-    "seen": 1796944373.8112433,
-    "ast_hash": "843b9ec4ff20bbf3595607e710856439",
+    "mtime": 1796949906.62903,
+    "seen": 1796950045.9273162,
+    "ast_hash": "138d655f25adbba9b19131114f218814",
     "semantic_hash": ""
   },
   "marca/perfil-instagram-tiktok.png": {
-    "mtime": 1796943893.4660697,
-    "seen": 1796944373.8112433,
-    "ast_hash": "118e40bdd465230207b9f8cd49d4a99b",
-    "semantic_hash": ""
-  },
-  "marca/simbolo.svg": {
-    "mtime": 1796943891.5438833,
-    "seen": 1796944373.8112433,
-    "ast_hash": "254edfcddc38eab342c748e0619f5481",
+    "mtime": 1796949794.9845047,
+    "seen": 1796950045.9273162,
+    "ast_hash": "06d3ed35362440d19121b2c348f881b6",
     "semantic_hash": ""
   },
   "site/img/capa-01-metodo-neurofoco-tdah.png": {
-    "mtime": 1796944265.5023487,
-    "seen": 1796944373.8112433,
-    "ast_hash": "8c9235f1e0f2a57fd9cb6886d4a805c7",
+    "mtime": 1796949840.5954466,
+    "seen": 1796950045.9273162,
+    "ast_hash": "0a47ee043ab080b31cc8ad88bf109e03",
     "semantic_hash": ""
   },
   "site/img/capa-02-aprender-do-jeito-autista.png": {
-    "mtime": 1796944270.0971699,
-    "seen": 1796944373.8112433,
-    "ast_hash": "227ad3fd817531256eda38e7d022a6b0",
+    "mtime": 1796949848.704295,
+    "seen": 1796950045.9273162,
+    "ast_hash": "1b51c124f19de6d97a2d6039c9a9b385",
     "semantic_hash": ""
   },
   "site/img/capa-03-kit-imprimivel.png": {
-    "mtime": 1796944273.881544,
-    "seen": 1796944373.8112433,
-    "ast_hash": "d6c70be9c2013a6791400ed8b7b7258e",
+    "mtime": 1796949856.8847942,
+    "seen": 1796950045.9273162,
+    "ast_hash": "87a1e676988f41fe43308eff692c902f",
     "semantic_hash": ""
   },
   "site/img/capa-04-guia-escola-parceira.png": {
-    "mtime": 1796944277.776667,
-    "seen": 1796944373.8112433,
-    "ast_hash": "fcd19e9c72e2b6cdd0cfadd218091d3b",
+    "mtime": 1796949863.1888764,
+    "seen": 1796950045.9273162,
+    "ast_hash": "05a2490d3e135951ae3585a6a04dab80",
     "semantic_hash": ""
   },
   "site/img/favicon.svg": {
-    "mtime": 1796943893.8823974,
-    "seen": 1796944373.8112433,
-    "ast_hash": "254edfcddc38eab342c748e0619f5481",
+    "mtime": 1796949772.5910997,
+    "seen": 1796950045.9273162,
+    "ast_hash": "81b8b45839840b18cbd6d5cfd6195586",
     "semantic_hash": ""
   },
-  "site/img/logo-horizontal.svg": {
-    "mtime": 1796943893.9364905,
-    "seen": 1796944373.8112433,
-    "ast_hash": "843b9ec4ff20bbf3595607e710856439",
+  "marca/logo.html": {
+    "mtime": 1796949763.7425325,
+    "seen": 1796950045.9273162,
+    "ast_hash": "b028ea21df1b2620fff5fd94c6cf7270",
+    "semantic_hash": ""
+  },
+  "marca/icone.svg": {
+    "mtime": 1796949763.6187315,
+    "seen": 1796950045.9273162,
+    "ast_hash": "81b8b45839840b18cbd6d5cfd6195586",
+    "semantic_hash": ""
+  },
+  "marca/logo.png": {
+    "mtime": 1796949771.6472986,
+    "seen": 1796950045.9273162,
+    "ast_hash": "0762c00100677a41dcb7d2b89f6f658b",
+    "semantic_hash": ""
+  },
+  "marca/logo.svg": {
+    "mtime": 1796949763.5591965,
+    "seen": 1796950045.9273162,
+    "ast_hash": "2ca69514fc33fd328c841651914b150f",
     "semantic_hash": ""
   }
 }
