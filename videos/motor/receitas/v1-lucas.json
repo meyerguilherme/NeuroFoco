@@ -1,0 +1,387 @@
+{
+ "id": "v1-lucas",
+ "cenas": [
+  {
+   "cenario": "recreio",
+   "titulo": "Chamaram meu filho de LERDO",
+   "pers": [
+    [
+     "colega1",
+     230,
+     0.95
+    ],
+    [
+     "lucas",
+     760,
+     0.95
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "balões",
+     "itens": [
+      [
+       "LERDO!",
+       90,
+       560
+      ],
+      [
+       "BURRO!",
+       560,
+       470
+      ]
+     ]
+    }
+   ],
+   "falas": [
+    [
+     "colega1",
+     "Lerdo! Você é muito lerdo!"
+    ]
+   ],
+   "acoes": [
+    [
+     "colega1",
+     0.0,
+     "aponta"
+    ],
+    [
+     "colega1",
+     0.0,
+     "feliz"
+    ],
+    [
+     "lucas",
+     0.05,
+     "triste"
+    ],
+    [
+     "lucas",
+     0.2,
+     "chora",
+     3
+    ]
+   ],
+   "pausa": 0.1
+  },
+  {
+   "cenario": "diretoria",
+   "titulo": null,
+   "pers": [
+    [
+     "mae",
+     300,
+     1.05
+    ],
+    [
+     "prof",
+     790,
+     1.05
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "bilhete",
+     "texto": "Não para quieto."
+    }
+   ],
+   "falas": [
+    [
+     "prof",
+     "Seu filho não para quieto. Ele não vai passar de ano."
+    ]
+   ],
+   "acoes": [
+    [
+     "mae",
+     0.05,
+     "susto"
+    ],
+    [
+     "mae",
+     0.5,
+     "triste"
+    ],
+    [
+     "prof",
+     0.1,
+     "aponta"
+    ]
+   ],
+   "pausa": 0.3
+  },
+  {
+   "cenario": "sala",
+   "pers": [
+    [
+     "lucas",
+     420,
+     1.0
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "passaro"
+    },
+    {
+     "tipo": "lapis",
+     "x": 620,
+     "y": 1150
+    },
+    {
+     "tipo": "pensa"
+    }
+   ],
+   "falas": [
+    [
+     "mae",
+     "O Lucas tentava. Mas a cabeça dele ia embora."
+    ]
+   ],
+   "acoes": [
+    [
+     "lucas",
+     0.15,
+     "olha",
+     22,
+     -16
+    ],
+    [
+     "lucas",
+     0.6,
+     "olha",
+     -20,
+     -10
+    ]
+   ]
+  },
+  {
+   "cenario": "casa",
+   "pers": [
+    [
+     "lucas",
+     540,
+     1.0
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "pensa"
+    }
+   ],
+   "falas": [
+    [
+     "mae",
+     "Ele tentava, mas a cabeça ia embora. E voltava pra casa calado."
+    ]
+   ],
+   "acoes": [
+    [
+     "lucas",
+     0.1,
+     "triste"
+    ],
+    [
+     "lucas",
+     0.4,
+     "cabisbaixo"
+    ]
+   ]
+  },
+  {
+   "cenario": "noite",
+   "virada": 0.45,
+   "pers": [
+    [
+     "mae",
+     540,
+     1.15
+    ]
+   ],
+   "falas": [
+    [
+     "mae",
+     "Eu chorei aquela noite. Depois eu decidi: eu não vou desistir de você, filho."
+    ]
+   ],
+   "acoes": [
+    [
+     "mae",
+     0.02,
+     "triste"
+    ],
+    [
+     "mae",
+     0.05,
+     "chora",
+     3
+    ],
+    [
+     "mae",
+     0.5,
+     "decidido"
+    ]
+   ]
+  },
+  {
+   "cenario": "estudo",
+   "pers": [
+    [
+     "lucas",
+     360,
+     1.0
+    ],
+    [
+     "mae",
+     820,
+     1.0
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "timer",
+     "x": 620,
+     "y": 430
+    },
+    {
+     "tipo": "checklist",
+     "x": 60,
+     "y": 420,
+     "itens": [
+      "Ler 1 página",
+      "3 contas",
+      "Pular corda!"
+     ]
+    }
+   ],
+   "falas": [
+    [
+     "mae",
+     "Doze minutinhos e depois pula corda, combinado?"
+    ],
+    [
+     "lucas",
+     "Combinado!"
+    ]
+   ],
+   "acoes": [
+    [
+     "lucas",
+     0.05,
+     "feliz"
+    ],
+    [
+     "mae",
+     0.05,
+     "feliz"
+    ],
+    [
+     "lucas",
+     0.75,
+     "pula",
+     2
+    ]
+   ]
+  },
+  {
+   "cenario": "sala",
+   "pers": [
+    [
+     "lucas",
+     300,
+     1.0
+    ],
+    [
+     "prof",
+     800,
+     1.05
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "prova",
+     "nota": "10",
+     "x": 330,
+     "y": 480
+    },
+    {
+     "tipo": "confete",
+     "em": 0.3
+    }
+   ],
+   "falas": [
+    [
+     "prof",
+     "Lucas... nota dez!"
+    ],
+    [
+     "lucas",
+     "Eu consegui!"
+    ]
+   ],
+   "acoes": [
+    [
+     "lucas",
+     0.02,
+     "feliz"
+    ],
+    [
+     "prof",
+     0.02,
+     "feliz"
+    ],
+    [
+     "lucas",
+     0.3,
+     "pula",
+     4
+    ]
+   ]
+  },
+  {
+   "cenario": "marca",
+   "pers": [
+    [
+     "mae",
+     330,
+     1.0
+    ],
+    [
+     "lucas",
+     760,
+     1.0
+    ]
+   ],
+   "props": [
+    {
+     "tipo": "cta",
+     "palavra": "FOCO"
+    }
+   ],
+   "falas": [
+    [
+     "mae",
+     "Quer saber o que a gente fez? Comenta FOCO que eu te mando o passo a passo."
+    ]
+   ],
+   "acoes": [
+    [
+     "mae",
+     0.02,
+     "feliz"
+    ],
+    [
+     "lucas",
+     0.02,
+     "feliz"
+    ],
+    [
+     "lucas",
+     0.15,
+     "acena"
+    ]
+   ],
+   "pausa": 1.2
+  }
+ ]
+}

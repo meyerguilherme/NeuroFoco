@@ -3,7 +3,7 @@ const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
 // LINK DO MERCADO PAGO: cole aqui quando o checkout estiver pronto e todos os botões de compra passam a usá-lo
-const CHECKOUT_URL = '';
+const CHECKOUT_URL = '/checkout';
 
 // barra de compra: sempre visível, some só quando o bloco de compra está na tela
 const barra = $('.barra'); barra.classList.add('on');

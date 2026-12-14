@@ -1,0 +1,10 @@
+name = "neurofoco"
+pages_build_output_dir = "site"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "PRODUTOS"
+id = "987554a68f37481fb640d94d6e0d8f86"
+
+[vars]
+SITE = "https://neurofoco-a71.pages.dev"

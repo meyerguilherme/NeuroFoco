@@ -1,0 +1,21 @@
+{"id":"v3-davi","cenas":[
+ {"cenario":"sala","titulo":"Tirou 3 e chamaram de BURRO","pers":[["davi",300,0.95],["colega2",780,0.9]],
+  "props":[{"tipo":"prova","nota":"3","cor":"#DC2626","materia":"Ciências","x":330,"y":420,"treme":true}],
+  "falas":[["colega2","Tirou três? Que burro!"],["davi","Eu sabia tudo. Mas a sala era barulhenta demais."]],
+  "acoes":[["colega2",0.0,"aponta"],["colega2",0.0,"feliz"],["davi",0.05,"triste"],["davi",0.4,"chora",3]],"pausa":0.1},
+ {"cenario":"diretoria","pers":[["mae",300,1.05],["coord",790,1.05]],"props":[{"tipo":"carta"}],
+  "falas":[["mae","Eu vim pedir o plano individual do meu filho. Prova adaptada é direito dele."],["coord","Tem razão. Vamos fazer."]],
+  "acoes":[["mae",0.02,"decidido"],["coord",0.6,"feliz"]]},
+ {"cenario":"quarto","pers":[["davi",360,0.95]],"props":[{"tipo":"orbita","x":720,"y":560},{"tipo":"emojis","itens":[["🐱",640,980,170]]}],
+  "falas":[["davi","Saturno tem anéis de gelo, entendeu, Pipoca?"]],
+  "acoes":[["davi",0.02,"feliz"],["davi",0.3,"olha",20,-12]]},
+ {"cenario":"silencio","pers":[["davi",540,1.0]],"props":[{"tipo":"ondas"},{"tipo":"emojis","itens":[["🎧",420,500,200]]}],
+  "falas":[["mae","Mesma matéria. Sala silenciosa. Outro jeito de estudar."]],
+  "acoes":[["davi",0.02,"feliz"]]},
+ {"cenario":"casa","pers":[["davi",320,0.95],["mae",790,1.05]],"props":[{"tipo":"prova","nota":"10","materia":"Ciências","x":330,"y":420},{"tipo":"confete","em":0.3}],
+  "falas":[["davi","Dez, mãe! Dez!"]],
+  "acoes":[["davi",0.02,"feliz"],["mae",0.05,"susto"],["mae",0.4,"feliz"],["davi",0.3,"pula",3]]},
+ {"cenario":"marca","pers":[["davi",400,1.0]],"props":[{"tipo":"cta","palavra":"FOCO"},{"tipo":"emojis","itens":[["🐱",680,1380,170]]}],
+  "falas":[["davi","Comenta FOCO que a gente te ensina como foi."]],
+  "acoes":[["davi",0.02,"feliz"],["davi",0.15,"acena"]],"pausa":1.0}
+]}
