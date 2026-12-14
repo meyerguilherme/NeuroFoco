@@ -1,17 +1,19 @@
+:root{--sol:#FACC15;--fundo:#0A0F1F;--cartao:#111A33}
 *{box-sizing:border-box;margin:0}body{background:radial-gradient(800px 500px at 50% -10%,#1D3A8A,#0A0F1F 70%) #0A0F1F;color:#E5E7EB;font:16px/1.5 Inter,system-ui,sans-serif;min-height:100vh}
 .ck{max-width:520px;margin:0 auto;padding:20px 18px 60px}.volta{color:#94A3B8;text-decoration:none;font-size:14px}
-h1{font:800 32px/1.08 "Bricolage Grotesque",sans-serif;margin:18px 0 18px;color:#fff;letter-spacing:-.02em}h1 em{font-style:normal;color:#FACC15}
+h1{font:800 32px/1.08 "Bricolage Grotesque",sans-serif;margin:18px 0 18px;color:#fff;letter-spacing:-.02em}h1 em{font-style:normal;color:var(--sol)}
 .sub{color:#94A3B8;margin:-6px 0 16px}
-.caixa{display:block;background:#111A33;border:1px solid #1E2A4D;border-radius:20px;padding:18px;margin-bottom:14px}
-.pedido{display:flex;gap:14px;align-items:center}.pedido img{width:84px;flex:none}.pedido b{display:block;color:#fff;font-size:17px}.pedido small{display:block;color:#94A3B8}.pedido s{color:#64748B}.pedido strong{color:#FACC15;font-size:20px}
-.bump{border:2px dashed #FACC15;cursor:pointer;position:relative;transition:background .2s,border-color .2s}.bump.on{background:#2A2410;border-style:solid}
-.bump input{width:22px;height:22px;accent-color:#FACC15;vertical-align:middle;margin-right:8px}.pisca{font-weight:800;color:#FACC15;vertical-align:middle}
-.bl{display:flex;gap:12px;margin-top:12px;align-items:center}.bl img{width:76px;flex:none}.bl p{font-size:14px;color:#CBD5E1}.bl b{color:#fff;display:block}.bl i{color:#FACC15;font-style:normal;font-weight:700}
+.caixa{display:block;background:var(--cartao);border:1px solid #1E2A4D;border-radius:20px;padding:18px;margin-bottom:14px}
+.pedido{display:flex;gap:14px;align-items:center}.pedido img{width:84px;flex:none}.pedido b{display:block;color:#fff;font-size:17px}.pedido small{display:block;color:#94A3B8}.pedido s{color:#64748B}.pedido strong{color:var(--sol);font-size:20px}
+.bump{border:2px dashed var(--sol);cursor:pointer;position:relative;transition:background .2s,border-color .2s}.bump.on{background:#2A2410;border-style:solid}
+.bump input{width:22px;height:22px;accent-color:var(--sol);vertical-align:middle;margin-right:8px}.pisca{font-weight:800;color:var(--sol);vertical-align:middle}
+.bl{display:flex;gap:12px;margin-top:12px;align-items:center}.bl img{width:76px;flex:none}.bl p{font-size:14px;color:#CBD5E1}.bl b{color:#fff;display:block}.bl i{color:var(--sol);font-style:normal;font-weight:700}
 .lb{display:block;font-weight:700;color:#fff;margin-bottom:8px}.lb small{color:#94A3B8;font-weight:400}
 input[type=email]{width:100%;padding:15px 16px;border-radius:14px;border:1px solid #334155;background:#0A0F1F;color:#fff;font:16px Inter}
-input[type=email]:focus{outline:2px solid #FACC15;border-color:transparent}
-.total{display:flex;justify-content:space-between;margin:16px 0 12px;font-size:18px}.total b{color:#FACC15;font-size:24px}
-.pagar{width:100%;padding:18px;border:0;border-radius:16px;background:#FACC15;color:#0A0F1F;font:800 18px Inter;cursor:pointer;transition:transform .12s}.pagar:active{transform:scale(.97)}.pagar:disabled{opacity:.6}
+input[type=email]:focus{outline:2px solid var(--sol);border-color:transparent}
+.total{display:flex;justify-content:space-between;margin:16px 0 12px;font-size:18px}.total b{color:var(--sol);font-size:24px}
+.pagar{width:100%;padding:18px;border:0;border-radius:16px;background:var(--sol);color:#0A0F1F;font:800 18px Inter;cursor:pointer;transition:transform .12s}.pagar:active{transform:scale(.97)}.pagar:disabled{opacity:.6}
 .erro{color:#F87171;min-height:22px;margin-top:8px;font-size:14px}
 .selos{list-style:none;padding:0;display:grid;gap:6px;color:#94A3B8;font-size:14px;margin-top:6px}
-.dl{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px;border-radius:14px;background:#0A0F1F;border:1px solid #334155;color:#fff;text-decoration:none;font-weight:700;margin-bottom:10px}.dl span{color:#FACC15;font-size:14px;white-space:nowrap}
+.dl{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px;border-radius:14px;background:#0A0F1F;border:1px solid #334155;color:#fff;text-decoration:none;font-weight:700;margin-bottom:10px}.dl span{color:var(--sol);font-size:14px;white-space:nowrap}
+.aviso{color:#FDE68A;font-size:14px;margin-top:4px}.suporte{margin-top:18px;font-size:14px}.suporte a{color:var(--sol)}.acoes{margin:6px 0 14px}

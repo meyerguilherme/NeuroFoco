@@ -63,8 +63,5 @@ function confete() {
   }
 }
 
-// botões de compra: sem link ainda, os do topo levam ao bloco de compra
-$$('[data-checkout]').forEach(a => {
-  if (CHECKOUT_URL) { a.href = CHECKOUT_URL; return; }
-  if (a.closest('#comprar')) a.addEventListener('click', e => { e.preventDefault(); alert('Checkout do Mercado Pago em configuração. Em breve!'); });
-});
+// todos os botões de compra levam ao checkout
+$$('[data-checkout]').forEach(a => { a.href = CHECKOUT_URL; });

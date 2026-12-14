@@ -1,21 +1,13 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Seus e-books · NeuroFoco</title><link rel="icon" href="img/favicon.svg"><meta name="robots" content="noindex">
+<title>Seus e-books · NeuroFoco</title><link rel="icon" href="img/favicon.svg"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="checkout.css"></head><body>
 <main class="ck">
  <h1 id="tit">Conferindo seu pagamento…</h1>
  <p id="sub" class="sub">Só um instante.</p>
  <section class="caixa" id="lista" hidden></section>
+ <div class="acoes" id="acoes" hidden><button class="pagar" id="denovo">Verificar de novo</button></div>
+ <p class="sub suporte">Precisa de ajuda? Fale com a gente no Instagram <a href="https://instagram.com/neurofoco.aprende" target="_blank" rel="noopener">@neurofoco.aprende</a>.</p>
  <p class="sub" id="dica" hidden>💡 Salve esta página nos favoritos: o link continua funcionando para baixar de novo.</p>
 </main>
-<script>
-const id=new URLSearchParams(location.search).get('payment_id')||new URLSearchParams(location.search).get('collection_id');
-const T=document.getElementById('tit'),S=document.getElementById('sub'),L=document.getElementById('lista');let n=0;
-async function ver(){if(!id){T.textContent='Pagamento não encontrado';S.textContent='Se você já pagou, abra o link do e-mail do Mercado Pago.';return}
- const j=await fetch('/api/entrega?payment_id='+encodeURIComponent(id)).then(r=>r.json()).catch(()=>({}));
- if(j.ok){T.innerHTML='Pronto! Seus e-books <em>chegaram</em> 🎉';S.textContent='Toque para baixar:';L.hidden=false;document.getElementById('dica').hidden=false;
-  L.innerHTML=j.arquivos.map(a=>`<a class="dl" href="${a.url}">📘 ${a.nome}<span>Baixar PDF ↓</span></a>`).join('');return}
- if(++n<20){T.textContent='Aguardando a confirmação…';S.textContent='Se pagou com Pix, isso leva alguns segundos.';setTimeout(ver,4000)}
- else{T.textContent='Pagamento ainda não aprovado';S.textContent='Assim que aprovar, recarregue esta página.'}}
-ver();
-</script></body></html>
+<script src="obrigado.js"></script></body></html>

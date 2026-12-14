@@ -7,11 +7,11 @@
  <h1>Falta pouco pra lição virar <em>leve</em></h1>
  <section class="caixa pedido">
   <img src="img/produtos/01-metodo-neurofoco-tdah.png" alt="">
-  <div><b>Kit NeuroFoco completo</b><small>4 e-books · acesso imediato</small><s>R$ 97,00</s> <strong>R$ 29,90</strong></div>
+  <div><b>Kit NeuroFoco completo</b><small>4 e-books · acesso imediato</small><s data-preco="de">R$ 97,00</s> <strong data-preco="kit">R$ 29,90</strong></div>
  </section>
  <label class="caixa bump" id="bump">
   <input type="checkbox" id="cbump">
-  <span class="pisca">SIM! Quero adicionar por só R$ 9,90</span>
+  <span class="pisca">SIM! Quero adicionar por só <span data-preco="bump">R$ 9,90</span></span>
   <div class="bl"><img src="img/produtos/05-amigos-e-brincadeiras.png" alt=""><p><b>Amigos & Brincadeiras</b> Histórias sociais, bingo das emoções, cartas de conversa e 5 jogos para seu filho fazer amigos sem medo. <i>Só nesta página.</i></p></div>
  </label>
  <section class="caixa">
@@ -20,16 +20,8 @@
   <div class="total"><span>Total</span><b id="total">R$ 29,90</b></div>
   <button id="pagar" class="pagar">Pagar com Pix ou cartão →</button>
   <p class="erro" id="erro" role="alert"></p>
+  <p class="aviso" id="voltou" hidden>O pagamento não foi concluído. Seus dados continuam aqui: é só tentar de novo.</p>
   <ul class="selos"><li>🔒 Pagamento seguro Mercado Pago</li><li>⚡ Pix libera na hora</li><li>↩️ Garantia de 7 dias</li></ul>
  </section>
 </main>
-<script>
-const cb=document.getElementById('cbump'),tot=document.getElementById('total'),bt=document.getElementById('pagar'),er=document.getElementById('erro');
-cb.onchange=()=>{tot.textContent=cb.checked?'R$ 39,80':'R$ 29,90';document.getElementById('bump').classList.toggle('on',cb.checked)};
-bt.onclick=async()=>{const email=document.getElementById('email').value.trim();er.textContent='';
- if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){er.textContent='Digite um e-mail válido.';return}
- bt.disabled=true;bt.textContent='Abrindo pagamento…';
- try{const r=await fetch('/api/checkout',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email,bump:cb.checked})});const j=await r.json();
-  if(j.url){location.href=j.url;return}er.textContent=j.erro||'Erro ao abrir o pagamento.'}catch(e){er.textContent='Sem conexão. Tente de novo.'}
- bt.disabled=false;bt.textContent='Pagar com Pix ou cartão →'};
-</script></body></html>
+<script src="checkout.js"></script></body></html>
