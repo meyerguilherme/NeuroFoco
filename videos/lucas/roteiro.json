@@ -1,0 +1,13 @@
+{
+  "voz": "pt-BR-FranciscaNeural",
+  "cenas": [
+    {"imagem": "cenas/1.jpg", "legenda": "Ele era só preguiçoso?", "fala": "Todo mundo dizia que o meu filho era preguiçoso."},
+    {"imagem": "cenas/2.jpg", "legenda": "5 minutos de atenção", "fala": "O Lucas sentava pra estudar e, cinco minutos depois, já estava em outro planeta."},
+    {"imagem": "cenas/3.jpg", "legenda": "Os apelidos começaram", "fala": "Na escola, começaram os apelidos. Ele chegava em casa calado."},
+    {"imagem": "cenas/4.jpg", "legenda": "Diagnóstico: TDAH", "fala": "Até que veio o diagnóstico: TDAH. E eu entendi. Não era falta de vontade."},
+    {"imagem": "cenas/5.jpg", "legenda": "12 min de foco, pausa, repete", "fala": "Mudei o jeito de estudar: blocos de doze minutos, um timer que dá pra ver, tarefa em pedacinhos e pausa pulando corda."},
+    {"imagem": "cenas/6.jpg", "legenda": "A primeira nota 10!", "fala": "Três meses depois, ele chegou correndo com a primeira nota dez da vida."}
+  ],
+  "final": ["O método está no link da bio", "@neurofoco"],
+  "fala_final": "O método que a gente usou está no link da bio. NeuroFoco."
+}

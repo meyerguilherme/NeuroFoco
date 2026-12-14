@@ -2,5 +2,10 @@
   "0": "NeuroFoco · Roteiros de Reels/TikTok (histórias)",
   "1": "app.js",
   "2": "gerar-pdfs.sh",
-  "3": "README.md"
+  "3": "README.md",
+  "4": "montar.py",
+  "5": "gerar_imagem.py",
+  "6": "subprocess",
+  "7": "edge_tts",
+  "8": "desenha"
 }

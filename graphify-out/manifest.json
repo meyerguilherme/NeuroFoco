@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "site/app.js": {
-    "mtime": 1796949980.3570685,
-    "seen": 1796950045.9273162,
-    "ast_hash": "c8aac3f3affcbbdae60d36f15787e362",
+    "mtime": 1797257065.9882874,
+    "seen": 1797257826.7137258,
+    "ast_hash": "d98b187058d03abcfbed76264108e6a5",
     "semantic_hash": ""
   },
   "README.md": {
@@ -18,9 +18,9 @@
     "semantic_hash": ""
   },
   "marca/perfil.html": {
-    "mtime": 1796949791.6093433,
-    "seen": 1796950045.9273162,
-    "ast_hash": "fd08ac354900fc004aad19d826dd6da3",
+    "mtime": 1797256985.675915,
+    "seen": 1797257826.7137258,
+    "ast_hash": "4319941e0b78f96ab888674b191cb029",
     "semantic_hash": ""
   },
   "roteiros/roteiros-reels.md": {
@@ -30,9 +30,9 @@
     "semantic_hash": ""
   },
   "site/index.html": {
-    "mtime": 1796949906.62903,
-    "seen": 1796950045.9273162,
-    "ast_hash": "138d655f25adbba9b19131114f218814",
+    "mtime": 1797257021.3927102,
+    "seen": 1797257826.7137258,
+    "ast_hash": "d1c3f1352428dd1d87d311ec19f0500d",
     "semantic_hash": ""
   },
   "marca/perfil-instagram-tiktok.png": {
@@ -66,21 +66,21 @@
     "semantic_hash": ""
   },
   "site/img/favicon.svg": {
-    "mtime": 1796949772.5910997,
-    "seen": 1796950045.9273162,
-    "ast_hash": "81b8b45839840b18cbd6d5cfd6195586",
+    "mtime": 1797256985.7688735,
+    "seen": 1797257826.7137258,
+    "ast_hash": "eb5bb8ee9e99c50c9d870e17376a657e",
     "semantic_hash": ""
   },
   "marca/logo.html": {
-    "mtime": 1796949763.7425325,
-    "seen": 1796950045.9273162,
-    "ast_hash": "b028ea21df1b2620fff5fd94c6cf7270",
+    "mtime": 1797256985.5666716,
+    "seen": 1797257826.7137258,
+    "ast_hash": "43a6c91b6cac14da2e0b0a262d954abe",
     "semantic_hash": ""
   },
   "marca/icone.svg": {
-    "mtime": 1796949763.6187315,
-    "seen": 1796950045.9273162,
-    "ast_hash": "81b8b45839840b18cbd6d5cfd6195586",
+    "mtime": 1797256985.3578677,
+    "seen": 1797257826.7137258,
+    "ast_hash": "eb5bb8ee9e99c50c9d870e17376a657e",
     "semantic_hash": ""
   },
   "marca/logo.png": {
@@ -90,9 +90,99 @@
     "semantic_hash": ""
   },
   "marca/logo.svg": {
-    "mtime": 1796949763.5591965,
-    "seen": 1796950045.9273162,
-    "ast_hash": "2ca69514fc33fd328c841651914b150f",
+    "mtime": 1797256985.4575617,
+    "seen": 1797257826.7137258,
+    "ast_hash": "2e63ac768121a8886913f626d56f9d3c",
+    "semantic_hash": ""
+  },
+  "ferramentas/gerar_imagem.py": {
+    "mtime": 1797257160.1472871,
+    "seen": 1797257826.7137258,
+    "ast_hash": "74ada3bec226d5981a04389631576e8b",
+    "semantic_hash": ""
+  },
+  "videos/lucas/roteiro.json": {
+    "mtime": 1797257490.4316413,
+    "seen": 1797257826.7137258,
+    "ast_hash": "52ef54bc806536193851d759df4c5100",
+    "semantic_hash": ""
+  },
+  "videos/montar.py": {
+    "mtime": 1797257622.2498016,
+    "seen": 1797257826.7137258,
+    "ast_hash": "815a991c0764273f2b7f71e0a705f1c7",
+    "semantic_hash": ""
+  },
+  "site/img/bia.jpg": {
+    "mtime": 1797257777.5126348,
+    "seen": 1797257826.7137258,
+    "ast_hash": "2679cc356312b0be6599976a23893263",
+    "semantic_hash": ""
+  },
+  "site/img/davi.jpg": {
+    "mtime": 1797257780.9879682,
+    "seen": 1797257826.7137258,
+    "ast_hash": "2775674528341811bea89955d868f1dc",
+    "semantic_hash": ""
+  },
+  "site/img/lucas.jpg": {
+    "mtime": 1797257778.9709349,
+    "seen": 1797257826.7137258,
+    "ast_hash": "da6b7adc69fdfc993800755b89e3290f",
+    "semantic_hash": ""
+  },
+  "site/img/sofia.jpg": {
+    "mtime": 1797257780.0981364,
+    "seen": 1797257826.7137258,
+    "ast_hash": "64a7aecc333e315de9a0c6da150046e4",
+    "semantic_hash": ""
+  },
+  "site/img/turma.jpg": {
+    "mtime": 1797257183.5289323,
+    "seen": 1797257826.7137258,
+    "ast_hash": "1c537940ca1bb545ef151cc198397239",
+    "semantic_hash": ""
+  },
+  "videos/lucas/cenas/1.jpg": {
+    "mtime": 1797257271.4997072,
+    "seen": 1797257826.7137258,
+    "ast_hash": "ac521cfc3dbd274ebe8f05cb6b20d621",
+    "semantic_hash": ""
+  },
+  "videos/lucas/cenas/2.jpg": {
+    "mtime": 1797257269.4829938,
+    "seen": 1797257826.7137258,
+    "ast_hash": "cad8f6aef79838339a2c115eb7de51c0",
+    "semantic_hash": ""
+  },
+  "videos/lucas/cenas/3.jpg": {
+    "mtime": 1797257377.137484,
+    "seen": 1797257826.7137258,
+    "ast_hash": "37e3525e0871da9e30363cf34b7fee42",
+    "semantic_hash": ""
+  },
+  "videos/lucas/cenas/4.jpg": {
+    "mtime": 1797257301.9098928,
+    "seen": 1797257826.7137258,
+    "ast_hash": "4b8d87d5604c674afac90d3bc88f88d4",
+    "semantic_hash": ""
+  },
+  "videos/lucas/cenas/5.jpg": {
+    "mtime": 1797257310.123219,
+    "seen": 1797257826.7137258,
+    "ast_hash": "cccb54a5dcb37797902b08015188851d",
+    "semantic_hash": ""
+  },
+  "videos/lucas/cenas/6.jpg": {
+    "mtime": 1797257429.2535028,
+    "seen": 1797257826.7137258,
+    "ast_hash": "ab91d08be063c80f68837091771a1f44",
+    "semantic_hash": ""
+  },
+  "videos/lucas/lucas-reel.mp4": {
+    "mtime": 1797257757.2629192,
+    "seen": 1797257826.7137258,
+    "ast_hash": "0f3359eb96e8c8d18a4617710e33f76f",
     "semantic_hash": ""
   }
 }
