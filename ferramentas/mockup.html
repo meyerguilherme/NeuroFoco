@@ -1,0 +1,11 @@
+<!doctype html><html><head><style>
+html,body{margin:0;background:transparent;width:900px;height:1000px;overflow:hidden}
+.cena{position:absolute;inset:0;display:grid;place-items:center;perspective:1800px}
+.livro{position:relative;width:520px;height:735px;transform-style:preserve-3d;transform:rotateY(-28deg) rotateX(6deg)}
+.capa{position:absolute;inset:0;background-size:cover;background-position:center;border-radius:4px 10px 10px 4px;box-shadow:inset 8px 0 14px -6px rgba(255,255,255,.35),inset 22px 0 12px -14px rgba(0,0,0,.6)}
+.capa::after{content:'';position:absolute;inset:0;border-radius:inherit;background:linear-gradient(105deg,rgba(255,255,255,.22),transparent 30%,transparent 70%,rgba(0,0,0,.25))}
+.paginas{position:absolute;top:8px;bottom:8px;right:0;width:46px;transform-origin:right;transform:rotateY(90deg) translateX(46px);background:repeating-linear-gradient(90deg,#f4f1ea 0 2px,#dcd6c8 2px 3px);border-radius:0 4px 4px 0}
+.lombada{position:absolute;top:0;bottom:0;left:0;width:46px;transform-origin:left;transform:rotateY(90deg);background:#0b1230}
+.sombra{position:absolute;bottom:40px;left:50%;width:560px;height:60px;translate:-50% 0;background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent);filter:blur(6px)}
+</style></head><body><div class="cena"><div class="sombra"></div><div class="livro"><div class="paginas"></div><div class="capa" id="c"></div></div></div>
+<script>document.getElementById('c').style.backgroundImage='url('+decodeURIComponent(location.hash.slice(1))+')'</script></body></html>

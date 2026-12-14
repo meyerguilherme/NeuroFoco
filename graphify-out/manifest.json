@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "site/app.js": {
-    "mtime": 1797257065.9882874,
-    "seen": 1797257826.7137258,
-    "ast_hash": "d98b187058d03abcfbed76264108e6a5",
+    "mtime": 1797259202.946308,
+    "seen": 1797259317.2812471,
+    "ast_hash": "ff42b3257e04e7a9816dac058c36057b",
     "semantic_hash": ""
   },
   "README.md": {
@@ -18,9 +18,9 @@
     "semantic_hash": ""
   },
   "marca/perfil.html": {
-    "mtime": 1797256985.675915,
-    "seen": 1797257826.7137258,
-    "ast_hash": "4319941e0b78f96ab888674b191cb029",
+    "mtime": 1797258823.8106484,
+    "seen": 1797259317.2812471,
+    "ast_hash": "b96619a94674dfd54c1b22c44e3502e2",
     "semantic_hash": ""
   },
   "roteiros/roteiros-reels.md": {
@@ -30,39 +30,39 @@
     "semantic_hash": ""
   },
   "site/index.html": {
-    "mtime": 1797257021.3927102,
-    "seen": 1797257826.7137258,
-    "ast_hash": "d1c3f1352428dd1d87d311ec19f0500d",
+    "mtime": 1797259203.1174047,
+    "seen": 1797259317.2812471,
+    "ast_hash": "780c9db4d50ebcae3976fb212121fbf0",
     "semantic_hash": ""
   },
   "marca/perfil-instagram-tiktok.png": {
-    "mtime": 1796949794.9845047,
-    "seen": 1796950045.9273162,
-    "ast_hash": "06d3ed35362440d19121b2c348f881b6",
+    "mtime": 1797258827.379083,
+    "seen": 1797259317.2812471,
+    "ast_hash": "6a9f08649f8ed8d10ea82f7a203ba123",
     "semantic_hash": ""
   },
   "site/img/capa-01-metodo-neurofoco-tdah.png": {
-    "mtime": 1796949840.5954466,
-    "seen": 1796950045.9273162,
-    "ast_hash": "0a47ee043ab080b31cc8ad88bf109e03",
+    "mtime": 1797259043.6522603,
+    "seen": 1797259317.2812471,
+    "ast_hash": "424a8398bb0892200a027e76aa3c1d71",
     "semantic_hash": ""
   },
   "site/img/capa-02-aprender-do-jeito-autista.png": {
-    "mtime": 1796949848.704295,
-    "seen": 1796950045.9273162,
-    "ast_hash": "1b51c124f19de6d97a2d6039c9a9b385",
+    "mtime": 1797259049.940112,
+    "seen": 1797259317.2812471,
+    "ast_hash": "d31aec8ceaaefdd034a97e1cbbb4742c",
     "semantic_hash": ""
   },
   "site/img/capa-03-kit-imprimivel.png": {
-    "mtime": 1796949856.8847942,
-    "seen": 1796950045.9273162,
-    "ast_hash": "87a1e676988f41fe43308eff692c902f",
+    "mtime": 1797259056.5901914,
+    "seen": 1797259317.2812471,
+    "ast_hash": "cc238e4a0c2dca652e82affa8b771030",
     "semantic_hash": ""
   },
   "site/img/capa-04-guia-escola-parceira.png": {
-    "mtime": 1796949863.1888764,
-    "seen": 1796950045.9273162,
-    "ast_hash": "05a2490d3e135951ae3585a6a04dab80",
+    "mtime": 1797259062.4952013,
+    "seen": 1797259317.2812471,
+    "ast_hash": "4fa1b1dc3eb6a353971bb6c54bf6845f",
     "semantic_hash": ""
   },
   "site/img/favicon.svg": {
@@ -183,6 +183,60 @@
     "mtime": 1797257757.2629192,
     "seen": 1797257826.7137258,
     "ast_hash": "0f3359eb96e8c8d18a4617710e33f76f",
+    "semantic_hash": ""
+  },
+  "ferramentas/editar_site.py": {
+    "mtime": 1797259151.730307,
+    "seen": 1797259317.2812471,
+    "ast_hash": "e566dc3c150217773eaeec1273b8614f",
+    "semantic_hash": ""
+  },
+  "ferramentas/mockup.html": {
+    "mtime": 1797258981.2099237,
+    "seen": 1797259317.2812471,
+    "ast_hash": "8633ff662bdfe2624508c2e2e9582763",
+    "semantic_hash": ""
+  },
+  "videos/roteiros-animados.md": {
+    "mtime": 1797259260.5465,
+    "seen": 1797259317.2812471,
+    "ast_hash": "8460d2e7350f5bac310276648a4689cf",
+    "semantic_hash": ""
+  },
+  "site/img/capa-05-amigos-e-brincadeiras.png": {
+    "mtime": 1797259069.7043374,
+    "seen": 1797259317.2812471,
+    "ast_hash": "af57d32f67974f28001b9ddf8c122c01",
+    "semantic_hash": ""
+  },
+  "site/img/produtos/01-metodo-neurofoco-tdah.png": {
+    "mtime": 1797259076.3021226,
+    "seen": 1797259317.2812471,
+    "ast_hash": "21b1a1f8e4073a246cedab12b9e21d97",
+    "semantic_hash": ""
+  },
+  "site/img/produtos/02-aprender-do-jeito-autista.png": {
+    "mtime": 1797259083.3563633,
+    "seen": 1797259317.2812471,
+    "ast_hash": "d5236ffc349b516021d8cfc5fb4bf070",
+    "semantic_hash": ""
+  },
+  "site/img/produtos/03-kit-imprimivel.png": {
+    "mtime": 1797259089.9835243,
+    "seen": 1797259317.2812471,
+    "ast_hash": "20caaa881a8522d2a3766467a0be7cc9",
+    "semantic_hash": ""
+  },
+  "site/img/produtos/04-guia-escola-parceira.png": {
+    "mtime": 1797259096.956152,
+    "seen": 1797259317.2812471,
+    "ast_hash": "eb565f75e12343777f73426897bd2de0",
+    "semantic_hash": ""
+  },
+  "site/img/produtos/05-amigos-e-brincadeiras.png": {
+    "mtime": 1797259104.2805886,
+    "seen": 1797259317.2812471,
+    "ast_hash": "e1481bfd4122abcaae47281d12463523",
     "semantic_hash": ""
   }
 }

@@ -1,0 +1,48 @@
+/* fita de conscientização (quebra-cabeça) */
+.fita{display:block;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
+.fita-hero{position:absolute;right:-4px;top:-96px;width:78px;height:100px;transform-origin:50% 10%;animation:fita 5s ease-in-out infinite}
+@keyframes fita{50%{transform:rotate(-6deg) translateY(-4px)}}
+.fita-compra{position:absolute;right:16px;top:-14px;width:70px;height:90px;transform:rotate(10deg)}
+.compra-card{position:relative}
+
+/* boletim antes/depois */
+.troca{display:inline-flex;background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:4px;margin-bottom:16px}
+.troca button{min-height:44px;padding:0 16px;border:0;border-radius:10px;background:none;color:var(--mudo);font:700 14px var(--fb);cursor:pointer;transition:background .25s,color .25s}
+.troca button[aria-selected=true]{background:var(--azul);color:#fff}
+.papel{position:relative;background:#FBF8F1;color:#1d2433;border-radius:16px;padding:18px 16px 22px;box-shadow:0 30px 60px -30px #000;transform:rotate(-.6deg);overflow:hidden}
+.papel .cab{display:flex;flex-direction:column;gap:2px;border-bottom:2px solid #1d2433;padding-bottom:10px;margin-bottom:8px}
+.papel .cab b{font:800 15px var(--fd);letter-spacing:.02em}
+.papel .cab span{font-size:13px;color:#5b6478}
+.papel table{width:100%;border-collapse:collapse;font-size:15px}
+.papel th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#5b6478;text-align:left;padding:6px 0}
+.papel td{padding:8px 0;border-bottom:1px dashed #d8d2c4}
+.nota-bar{width:42%;padding-right:12px!important}
+.nota-bar i{display:block;height:10px;border-radius:6px;background:#ef4444;width:var(--a);transition:width 1s var(--ease),background .6s}
+.papel .n{width:48px;text-align:right;font:800 20px var(--fd);color:#dc2626;transition:color .6s}
+.obs{margin-top:12px;display:grid;gap:6px;font-size:14px}
+.obs p{display:flex;justify-content:space-between}
+.obs span{color:#5b6478}
+.obs b{color:#dc2626}
+.dep{display:none}
+.carimbo{position:absolute;right:12px;top:14px;font:800 18px var(--fd);letter-spacing:.06em;color:#dc2626;border:3px solid currentColor;border-radius:8px;padding:4px 10px;transform:rotate(-12deg);opacity:.85}
+.papel[data-estado=depois] .ant{display:none}
+.papel[data-estado=depois] .dep{display:inline}
+.papel[data-estado=depois] .nota-bar i{width:var(--d);background:#2563EB}
+.papel[data-estado=depois] .n,.papel[data-estado=depois] .obs b{color:#1d4ed8}
+.papel[data-estado=depois] .carimbo{color:#16a34a;animation:carimba .5s var(--mola)}
+@keyframes carimba{from{transform:rotate(-12deg) scale(2);opacity:0}}
+.aviso-bol{display:block;color:var(--mudo);font-size:12px;margin-top:12px}
+
+/* kit em pilha */
+.pilha-kit{position:relative;height:330px;margin:0 -16px 10px;overflow:hidden}
+.pilha-kit img{position:absolute;width:78%;top:-10px;left:11%;transition:transform .6s var(--mola)}
+.pilha-kit .k4{transform:translateX(-38%) rotate(-10deg) scale(.86)}
+.pilha-kit .k3{transform:translateX(38%) rotate(10deg) scale(.86)}
+.pilha-kit .k2{transform:translateX(-18%) rotate(-4deg) scale(.93)}
+.pilha-kit .k1{transform:translateX(8%) rotate(3deg)}
+.prod img{margin:-6px auto 6px}
+.fecho{font:800 22px/1.25 var(--fd);color:var(--txt);margin:6px 0 4px}
+.fecho b{color:var(--sol)}
+.rodape a:not(.btn){color:var(--ceu)}
+@media (min-width:760px){.pilha-kit{height:440px;max-width:620px;margin-inline:auto}.papel{max-width:560px}.fita-hero{width:96px;height:124px;top:-120px}}
+@media (prefers-reduced-motion:reduce){.fita-hero{animation:none}}

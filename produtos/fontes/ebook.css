@@ -41,3 +41,8 @@ th{background:var(--teal);color:var(--sand);font-family:'Bricolage Grotesque'}
 .cartao-row{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
 .cartao{border:.6mm dashed var(--teal);border-radius:5mm;padding:6mm;min-height:45mm;page-break-inside:avoid}
 .cartao b{font-family:'Bricolage Grotesque';font-size:15pt;color:var(--teal);display:block;margin-bottom:2mm}
+.capa{justify-content:flex-start;gap:14mm}
+.capa .arte{position:absolute;left:0;right:0;bottom:0;height:150mm;width:100%;object-fit:cover;object-position:center 30%;-webkit-mask-image:linear-gradient(transparent,#000 35%);mask-image:linear-gradient(transparent,#000 35%)}
+.capa .rodape{position:absolute;left:22mm;right:22mm;bottom:10mm;z-index:2;text-shadow:0 1px 6px #000}
+.capa .orb,.capa .orb2{display:none}
+.capa h1{font-size:38pt}

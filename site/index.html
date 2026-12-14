@@ -8,23 +8,33 @@
 <meta property="og:title" content="NeuroFoco · Seu filho estudando com foco, sem briga">
 <meta property="og:description" content="Kit com 4 e-books para pais de crianças com TDAH e autismo. R$ 29,90, acesso na hora.">
 <meta property="og:image" content="img/turma.jpg">
+<link rel="preload" as="image" href="img/turma.jpg">
 <meta name="theme-color" content="#0A0F1F">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="extra.css">
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <pattern id="pecas" width="128" height="32" patternUnits="userSpaceOnUse">
-      <rect width="128" height="32" fill="#fff"/>
-      <path d="M2 4h10a4 4 0 1 1 8 0h10v10a4 4 0 1 0 0 8v8H2z" fill="#3B82F6"/>
-      <path d="M34 4h10a4 4 0 1 0 8 0h10v26H34v-8a4 4 0 1 1 0-8z" fill="#EF4444"/>
-      <path d="M66 4h26v10a4 4 0 1 1 0 8v8H80a4 4 0 1 0-8 0h-6z" fill="#FACC15"/>
-      <path d="M98 4h10a4 4 0 1 1 8 0h10v26H98v-8a4 4 0 1 0 0-8z" fill="#22D3EE"/>
+    <pattern id="pecas" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)">
+      <rect width="20" height="20" fill="#EF4444"/><rect x="20" width="20" height="20" fill="#2563EB"/>
+      <rect y="20" width="20" height="20" fill="#FACC15"/><rect x="20" y="20" width="20" height="20" fill="#0EA5E9"/>
+      <circle cx="20" cy="10" r="4.5" fill="#EF4444"/><circle cx="10" cy="20" r="4.5" fill="#FACC15"/>
+      <circle cx="30" cy="20" r="4.5" fill="#2563EB"/><circle cx="20" cy="30" r="4.5" fill="#0EA5E9"/>
+      <path d="M0 0H40V40H0z M20 0v5.5M20 14.5V25.5M20 34.5V40M0 20h5.5M14.5 20h11M34.5 20H40" fill="none" stroke="#1B1F4A" stroke-width="1.1"/>
+      <circle cx="20" cy="10" r="4.5" fill="none" stroke="#1B1F4A" stroke-width="1.1"/><circle cx="10" cy="20" r="4.5" fill="none" stroke="#1B1F4A" stroke-width="1.1"/>
+      <circle cx="30" cy="20" r="4.5" fill="none" stroke="#1B1F4A" stroke-width="1.1"/><circle cx="20" cy="30" r="4.5" fill="none" stroke="#1B1F4A" stroke-width="1.1"/>
     </pattern>
+    <symbol id="fita" viewBox="0 0 210 270">
+      <path d="M40 262C60 196 162 126 152 62 146 22 76 16 64 54" fill="none" stroke="#1B1F4A" stroke-width="44"/>
+      <path d="M40 262C60 196 162 126 152 62 146 22 76 16 64 54" fill="none" stroke="url(#pecas)" stroke-width="38"/>
+      <path d="M64 54C54 104 124 178 172 262" fill="none" stroke="#1B1F4A" stroke-width="44"/>
+      <path d="M64 54C54 104 124 178 172 262" fill="none" stroke="url(#pecas)" stroke-width="38"/>
+    </symbol>
   </defs>
 </svg>
 
@@ -37,9 +47,9 @@
 
 <!-- HERO: direto -->
 <section class="hero" id="inicio">
-  <svg class="cordao" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 6 Q200 70 410 6" stroke="url(#pecas)" stroke-width="22" fill="none"/></svg>
   <div class="hero-img"><img src="img/turma.jpg" alt="Desenho de três crianças estudando felizes em uma mesa, uma delas com abafador de ruído" width="768" height="1024" fetchpriority="high"></div>
   <div class="hero-txt">
+    <svg class="fita fita-hero" aria-hidden="true"><use href="#fita"/></svg>
     <small class="kicker">Para pais · TDAH e autismo</small>
     <h1>Seu filho estudando <span class="grad">sem briga</span></h1>
     <p>4 e-books com o passo a passo pra hora da lição. Lê no celular hoje.</p>
@@ -72,15 +82,51 @@
   </div>
 </section>
 
+
+<!-- BOLETIM -->
+<section class="boletim" id="boletim">
+  <h2>O boletim do <span class="grad">Lucas</span></h2>
+  <p class="sub">3 meses de Método NeuroFoco. Toque para comparar.</p>
+  <div class="troca" role="tablist" aria-label="Comparar boletim">
+    <button role="tab" aria-selected="true" data-estado="antes">Antes</button>
+    <button role="tab" aria-selected="false" data-estado="depois">Depois do NeuroFoco</button>
+  </div>
+  <div class="papel" data-estado="antes">
+    <div class="cab"><b>BOLETIM ESCOLAR · 2º BIMESTRE</b><span>Aluno: Lucas · 4º ano B</span></div>
+    <table>
+      <thead><tr><th>Matéria</th><th></th><th>Nota</th></tr></thead>
+      <tbody>
+        <tr><td>Português</td><td class="nota-bar"><i style="--a:45%;--d:90%"></i></td><td class="n" data-a="4.5" data-d="9.0">4.5</td></tr>
+        <tr><td>Matemática</td><td class="nota-bar"><i style="--a:38%;--d:85%"></i></td><td class="n" data-a="3.8" data-d="8.5">3.8</td></tr>
+        <tr><td>Ciências</td><td class="nota-bar"><i style="--a:50%;--d:100%"></i></td><td class="n" data-a="5.0" data-d="10.0">5.0</td></tr>
+        <tr><td>História</td><td class="nota-bar"><i style="--a:42%;--d:95%"></i></td><td class="n" data-a="4.2" data-d="9.5">4.2</td></tr>
+        <tr><td>Geografia</td><td class="nota-bar"><i style="--a:55%;--d:90%"></i></td><td class="n" data-a="5.5" data-d="9.0">5.5</td></tr>
+        <tr><td>Inglês</td><td class="nota-bar"><i style="--a:40%;--d:88%"></i></td><td class="n" data-a="4.0" data-d="8.8">4.0</td></tr>
+      </tbody>
+    </table>
+    <div class="obs">
+      <p><span>Atenção em aula</span><b class="ant">Dispersa</b><b class="dep">Ótima</b></p>
+      <p><span>Convívio com colegas</span><b class="ant">Isolado</b><b class="dep">Participa</b></p>
+      <p><span>Tarefas de casa</span><b class="ant">Incompletas</b><b class="dep">Em dia</b></p>
+    </div>
+    <div class="carimbo"><span class="ant">RECUPERAÇÃO</span><span class="dep">APROVADO ★</span></div>
+  </div>
+  <small class="aviso-bol">Boletim ilustrativo do Lucas, personagem da turma NeuroFoco. Cada criança evolui no seu ritmo.</small>
+</section>
+
 <!-- PRODUTO -->
 <section class="dentro" id="dentro">
   <h2>O que você <span class="grad">recebe</span></h2>
-  <div class="celular" aria-hidden="true"><div class="tela"><img src="img/capa-01-metodo-neurofoco-tdah.png" alt=""></div></div>
+  <p class="sub">4 e-books ilustrados para ler no celular ou imprimir.</p>
+  <div class="pilha-kit" aria-hidden="true">
+    <img src="img/produtos/04-guia-escola-parceira.png" alt="" class="k4"><img src="img/produtos/03-kit-imprimivel.png" alt="" class="k3">
+    <img src="img/produtos/02-aprender-do-jeito-autista.png" alt="" class="k2"><img src="img/produtos/01-metodo-neurofoco-tdah.png" alt="" class="k1">
+  </div>
   <div class="carrossel">
-    <article class="prod"><img src="img/capa-01-metodo-neurofoco-tdah.png" alt="Capa: Método NeuroFoco TDAH" loading="lazy"><span class="selo">Principal</span><h3>Método NeuroFoco: TDAH</h3><p>12 capítulos e plano de 21 dias.</p></article>
-    <article class="prod"><img src="img/capa-02-aprender-do-jeito-autista.png" alt="Capa: Aprender do jeito autista" loading="lazy"><span class="selo">Bônus</span><h3>Aprender do jeito autista</h3><p>Agenda visual, sensorial e crises.</p></article>
-    <article class="prod"><img src="img/capa-03-kit-imprimivel.png" alt="Capa: Kit Imprimível" loading="lazy"><span class="selo">Bônus</span><h3>Kit Imprimível</h3><p>Rotina, checklist, pontos e cartões.</p></article>
-    <article class="prod"><img src="img/capa-04-guia-escola-parceira.png" alt="Capa: Escola Parceira" loading="lazy"><span class="selo">Bônus</span><h3>Escola Parceira</h3><p>Direitos, PEI e carta pronta.</p></article>
+    <article class="prod"><img src="img/produtos/01-metodo-neurofoco-tdah.png" alt="Livro Método NeuroFoco: TDAH" loading="lazy"><span class="selo">Principal</span><h3>Método NeuroFoco: TDAH</h3><p>12 capítulos e plano de 21 dias.</p></article>
+    <article class="prod"><img src="img/produtos/02-aprender-do-jeito-autista.png" alt="Livro Aprender do jeito autista" loading="lazy"><span class="selo">Bônus</span><h3>Aprender do jeito autista</h3><p>Agenda visual, sensorial e crises.</p></article>
+    <article class="prod"><img src="img/produtos/03-kit-imprimivel.png" alt="Livro Kit Imprimível" loading="lazy"><span class="selo">Bônus</span><h3>Kit Imprimível</h3><p>Rotina, checklist, pontos e cartões.</p></article>
+    <article class="prod"><img src="img/produtos/04-guia-escola-parceira.png" alt="Livro Escola Parceira" loading="lazy"><span class="selo">Bônus</span><h3>Escola Parceira</h3><p>Direitos, PEI e carta pronta.</p></article>
   </div>
 </section>
 
@@ -107,7 +153,7 @@
 <!-- COMPRA -->
 <section class="compra" id="comprar">
   <div class="compra-card">
-    <svg class="cordao mini" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 H400" stroke="url(#pecas)" stroke-width="22"/></svg>
+    <svg class="fita fita-compra" aria-hidden="true"><use href="#fita"/></svg>
     <span class="tag-q">Kit completo</span>
     <div class="preco"><s>R$ 97</s><b>R$ 29,90</b></div>
     <ul class="inclui"><li>Método NeuroFoco: TDAH</li><li>Aprender do jeito autista</li><li>Kit Imprimível</li><li>Escola Parceira</li></ul>
@@ -133,14 +179,15 @@
 
 <footer class="rodape">
   <a href="#inicio" class="logo">neuro<span>foco</span><i></i></a>
-  <p>Material educativo. Não substitui diagnóstico nem acompanhamento profissional. Personagens fictícios.</p>
-  <p>@neurofoco · contato@neurofoco.example · © 2026</p>
+  <p class="fecho">Hoje à noite a lição pode ser diferente.<br>Comece agora por <b>R$ 29,90</b>.</p>
+  <a href="#comprar" class="btn btn-sol" data-checkout>Quero começar hoje</a>
+  <p>Instagram e TikTok: <a href="https://instagram.com/neurofoco.aprende" rel="noopener">@neurofoco.aprende</a> · © 2026</p>
 </footer>
 
 <!-- barra de compra fixa -->
 <div class="barra" aria-label="Comprar">
   <div><s>R$ 97</s><b>R$ 29,90</b></div>
-  <a href="#comprar" class="btn btn-sol" data-checkout>Comprar agora</a>
+  <a href="#comprar" class="btn btn-sol" data-checkout>Quero o kit →</a>
 </div>
 
 <script src="app.js" defer></script>

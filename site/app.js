@@ -5,13 +5,19 @@ const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 // LINK DO MERCADO PAGO: cole aqui quando o checkout estiver pronto e todos os botões de compra passam a usá-lo
 const CHECKOUT_URL = '';
 
-// barra de compra: aparece depois do topo, some no bloco de compra
-const barra = $('.barra'), vis = { hero: true, compra: false };
-const io = new IntersectionObserver(es => {
-  es.forEach(e => vis[e.target.id === 'inicio' ? 'hero' : 'compra'] = e.isIntersecting);
-  barra.classList.toggle('on', !vis.hero && !vis.compra);
-});
-io.observe($('#inicio')); io.observe($('#comprar'));
+// barra de compra: sempre visível, some só quando o bloco de compra está na tela
+const barra = $('.barra'); barra.classList.add('on');
+new IntersectionObserver(es => es.forEach(e => barra.classList.toggle('on', !e.isIntersecting)), { threshold: .3 }).observe($('#comprar'));
+
+// boletim: alternar antes/depois e virar sozinho quando aparece na tela
+const papel = $('.papel');
+const estado = e => {
+  papel.dataset.estado = e;
+  $$('.troca button').forEach(b => b.setAttribute('aria-selected', b.dataset.estado === e));
+  $$('.papel .n').forEach(td => td.textContent = td.dataset[e === 'antes' ? 'a' : 'd']);
+};
+$$('.troca button').forEach(b => b.addEventListener('click', () => estado(b.dataset.estado)));
+new IntersectionObserver((es, o) => es.forEach(x => { if (x.isIntersecting) { setTimeout(() => estado('depois'), 1400); o.disconnect(); } }), { threshold: .6 }).observe(papel);
 
 // cartões que viram
 $$('.flip').forEach(b => b.addEventListener('click', () => b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true')));
