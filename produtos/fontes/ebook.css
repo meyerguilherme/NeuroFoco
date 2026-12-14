@@ -12,15 +12,15 @@ p{margin:0 0 3mm}
 ul,ol{margin:0 0 4mm;padding-left:6mm}
 li{margin-bottom:1.5mm}
 strong{color:var(--ink)}
-.capa{height:297mm;background:radial-gradient(circle at 80% 30%,#123a33 0,#0B0E16 55%);color:#F4F1EA;padding:26mm 22mm;display:flex;flex-direction:column;justify-content:space-between;page-break-after:always;position:relative;overflow:hidden}
+.capa{height:297mm;background:radial-gradient(circle at 80% 30%,#13234d 0,#0B0E16 55%);color:#F4F1EA;padding:26mm 22mm;display:flex;flex-direction:column;justify-content:space-between;page-break-after:always;position:relative;overflow:hidden}
 .capa.sun{background:radial-gradient(circle at 80% 30%,#3a3212 0,#0B0E16 55%)} .capa.coral{background:radial-gradient(circle at 80% 30%,#3a1d16 0,#0B0E16 55%)} .capa.sand{background:radial-gradient(circle at 80% 30%,#14304a 0,#0B0E16 55%)}
 .capa .marca{display:flex;gap:4mm;align-items:center;font-family:'Bricolage Grotesque';font-weight:800;font-size:16pt}
-.capa .marca{display:block;font-size:20pt;letter-spacing:-.03em}.capa .marca span{background:linear-gradient(90deg,#19D9A6,#FFC93C);-webkit-background-clip:text;color:transparent}.capa .marca i{width:2.4mm;height:2.4mm;border-radius:50%;background:#FFC93C;display:inline-block;margin-left:.6mm}
+.capa .marca{display:block;font-size:20pt;letter-spacing:-.03em}.capa .marca span{background:linear-gradient(90deg,#3B82F6,#FACC15);-webkit-background-clip:text;color:transparent}.capa .marca i{width:2.4mm;height:2.4mm;border-radius:50%;background:#FACC15;display:inline-block;margin-left:.6mm}
 .capa h1{font-size:42pt;margin:0 0 6mm;color:#F4F1EA;letter-spacing:-.03em}
 .capa .sub{font-size:15pt;max-width:140mm;opacity:.92}
-.capa .tag{display:inline-block;background:linear-gradient(90deg,#19D9A6,#FFC93C);color:#0B0E16;font-weight:700;padding:2mm 4mm;border-radius:20mm;margin-bottom:8mm;font-size:10pt;letter-spacing:.04em;text-transform:uppercase}
-.capa .orb{position:absolute;right:-40mm;top:70mm;width:150mm;height:150mm;border-radius:50%;border:14mm solid rgba(25,217,166,.12)}
-.capa .orb2{position:absolute;right:28mm;top:232mm;width:22mm;height:22mm;border-radius:50%;background:#FFC93C;box-shadow:0 0 20mm #FFC93C}
+.capa .tag{display:inline-block;background:linear-gradient(90deg,#3B82F6,#FACC15);color:#0B0E16;font-weight:700;padding:2mm 4mm;border-radius:20mm;margin-bottom:8mm;font-size:10pt;letter-spacing:.04em;text-transform:uppercase}
+.capa .orb{position:absolute;right:-40mm;top:70mm;width:150mm;height:150mm;border-radius:50%;border:14mm solid rgba(59,130,246,.12)}
+.capa .orb2{position:absolute;right:28mm;top:232mm;width:22mm;height:22mm;border-radius:50%;background:#FACC15;box-shadow:0 0 20mm #FACC15}
 .capa .rodape{font-size:10pt;opacity:.8}
 .cap{page-break-before:always}
 .num{font-family:'Bricolage Grotesque';font-weight:800;font-size:11pt;color:var(--coral);letter-spacing:.08em;text-transform:uppercase;margin-bottom:2mm}

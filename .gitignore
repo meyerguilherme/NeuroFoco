@@ -5,3 +5,4 @@ graphify-out/cache/
 node_modules/
 .vercel
 .env*
+.venv/
