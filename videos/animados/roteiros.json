@@ -1,0 +1,36 @@
+{
+"estilo": "Pixar 3D animated movie still, soft cinematic lighting, expressive cute characters, vertical 9:16 composition, highly detailed, warm colors, no text",
+"videos": {
+"v1-lucas": {"cenas": [
+ {"p": "a worried Brazilian mother in her 30s with dark hair sitting in a school principal office holding a note, eyes wide in shock, close-up", "fx": "gancho", "leg": "\"Ele não vai passar de ano\"", "falas": [["prof", "Seu filho não para quieto. Acho que ele não vai passar de ano."]]},
+ {"p": "a 9 year old boy with curly brown hair and blue hoodie sitting at a school desk, looking out the window at a bird, blank notebook, spinning a pencil", "fx": "flutua", "leg": "Ele tentava", "falas": [["mae", "O Lucas tentava. Mas a cabeça dele ia embora."]]},
+ {"p": "school playground, a 9 year old boy with curly brown hair and blue hoodie sitting alone on a bench with head down, other kids laughing and pointing in the background", "fx": "triste", "leg": "\"Lerdo!\"", "falas": [["crianca", "Ô lerdo!"], ["mae", "E ele chegava em casa calado."]]},
+ {"p": "night kitchen, a Brazilian mother with dark hair crying softly holding a phone, then determined expression, moody blue light", "fx": "triste", "leg": "Eu não vou desistir", "falas": [["mae", "Eu não vou desistir de você, filho."]]},
+ {"p": "a 9 year old boy with curly brown hair and blue hoodie smiling at an organized study desk with a colorful visual timer and a checklist, his mother beside him like a coach", "fx": "feliz", "leg": "12 min de foco + pausa", "falas": [["mae", "Doze minutinhos e depois pula corda, combinado?"], ["menino", "Combinado!"]]},
+ {"p": "a 9 year old boy with curly brown hair and blue hoodie jumping with joy in a classroom holding a test with a big red 10, classmates clapping, confetti", "fx": "vitoria", "leg": "NOTA 10!", "falas": [["prof", "Lucas... nota dez!"]]},
+ {"p": "a Brazilian mother with dark hair hugging her 9 year old curly haired son in blue hoodie, both smiling at the camera, cozy living room", "fx": "cta", "leg": "Comente FOCO 👇", "falas": [["mae", "Quer saber o que a gente fez? Comenta FOCO que eu te mando."]]}
+]},
+"v2-sofia": {"cenas": [
+ {"p": "a 7 year old autistic girl with braids, yellow noise-cancelling headphones and dinosaur t-shirt sitting on the living room floor covering her ears and screaming, her father looking shocked", "fx": "gancho", "leg": "Só mudou o horário", "falas": [["pai", "Foi só porque eu mudei o horário da lição..."]]},
+ {"p": "a Brazilian father in his 30s with short beard sitting on a sofa at night researching on his phone, thoughtful frown, lamp light", "fx": "flutua", "leg": "Não é birra", "falas": [["pai", "Não é birra. Ela não sabe o que vem depois."]]},
+ {"p": "a father and his 7 year old daughter with braids and yellow headphones sticking picture cards on a visual schedule board with velcro, the girl choosing a dinosaur card", "fx": "feliz", "leg": "Primeiro → Depois", "falas": [["pai", "Primeiro a lição, depois os dinossauros."], ["menina", "Depois dinossauro!"]]},
+ {"p": "a 7 year old girl with braids and yellow headphones counting toy dinosaurs on a table with a math worksheet, excited, counting on her fingers", "fx": "feliz", "leg": "O interesse vira ponte", "falas": [["menina", "Três T-Rex mais dois... cinco!"]]},
+ {"p": "a proud 7 year old girl with braids and yellow headphones removing a homework card from a visual schedule board by herself, father smiling in the background", "fx": "vitoria", "leg": "Sozinha!", "falas": [["menina", "Acabei, papai!"]]},
+ {"p": "a father with short beard and his 7 year old daughter with braids and yellow headphones smiling at the camera, the girl waving", "fx": "cta", "leg": "Comente FOCO 👇", "falas": [["pai", "Quer o passo a passo? Comenta FOCO que eu te mando."]]}
+]},
+"v3-davi": {"cenas": [
+ {"p": "a 10 year old autistic boy with round glasses and red t-shirt hunched over in a noisy chaotic classroom, a test paper with a big red 3 on his desk", "fx": "gancho", "leg": "Ele sabia tudo", "falas": [["menino", "A sala era muito barulhenta. Eu sabia tudo, mas travava."]]},
+ {"p": "a Brazilian mother handing a letter to a school coordinator across a desk, the coordinator reading and nodding kindly", "fx": "flutua", "leg": "Prova adaptada é direito", "falas": [["mae", "Eu vim pedir o plano individual do meu filho."]]},
+ {"p": "a 10 year old boy with round glasses and red t-shirt at home explaining planets to an orange cat, toy planets on the table", "fx": "feliz", "leg": "Ensinar fixa", "falas": [["menino", "Saturno tem anéis de gelo, entendeu, Pipoca?"]]},
+ {"p": "a calm 10 year old boy with round glasses, red t-shirt and headphones writing a test in a quiet empty classroom, soft light", "fx": "flutua", "leg": "Mesma matéria. Outro jeito.", "falas": [["mae", "Mesma matéria. Outro jeito."]]},
+ {"p": "a 10 year old boy with round glasses and red t-shirt proudly showing a test with a big red 10 to his mother who covers her mouth emotional", "fx": "vitoria", "leg": "10!", "falas": [["menino", "Dez, mãe!"]]},
+ {"p": "a 10 year old boy with round glasses and red t-shirt holding an orange cat, both looking at the camera, cozy bedroom with planet posters", "fx": "cta", "leg": "Comente FOCO 👇", "falas": [["menino", "Comenta FOCO que a gente te ensina."]]}
+]},
+"v4-bia": {"cenas": [
+ {"p": "a sad 15 year old girl with wavy hair and headphones around her neck in a school hallway, classmates whispering behind her, a list of failed students on the wall", "fx": "gancho", "leg": "\"Que burra\"", "falas": [["colega", "Repetiu de novo? Que burra."]]},
+ {"p": "a frustrated 15 year old girl with wavy hair in her bedroom at night with an open book, colorful letters floating and swirling in the air above the book", "fx": "triste", "leg": "As letras dançavam", "falas": [["bia", "As letras dançavam. Eu lia três vezes e não entendia."]]},
+ {"p": "a focused 15 year old girl with wavy hair wearing headphones studying with colorful flashcards and a timer on her phone, desk with plants, smiling", "fx": "feliz", "leg": "Ouvir + cartões + blocos", "falas": [["bia", "Aprendi a estudar ouvindo, com cartões e blocos curtos."]]},
+ {"p": "an overjoyed 15 year old girl with wavy hair screaming with happiness in front of a laptop, her mother running into the room", "fx": "vitoria", "leg": "APROVADA!", "falas": [["bia", "Mãe! Passei!"]]},
+ {"p": "a confident smiling 15 year old girl with wavy hair and headphones around her neck looking at the camera and pointing down", "fx": "cta", "leg": "Comente FOCO 👇", "falas": [["bia", "Se você tem um filho assim, comenta FOCO."]]}
+]}
+}}

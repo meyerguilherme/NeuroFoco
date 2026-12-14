@@ -7,3 +7,4 @@ node_modules/
 .env*
 .venv/
 videos/*/_tmp/
+videos/animados/*/_tmp/
