@@ -1,18 +1,23 @@
-Vertical 9:16, 45 seconds, multi-shot 3D animated family film, expressive stylized characters, cinematic lighting. Start exactly on the start frame and finish exactly on the end frame. All dialogue in Brazilian Portuguese with natural lip-sync, native music and sound effects.
+Vertical 9:16, 45 seconds, multi-shot 3D animated family film, expressive stylized characters, cinematic lighting. All dialogue in Brazilian Portuguese with natural lip-sync, native music and sound effects.
 
-CHARACTERS (same face, hair and clothes in every shot):
-- MOTHER, Brazilian woman in her 30s, tan skin, long straight dark brown hair, pink t-shirt, jeans. Warm voice, also the narrator.
-- LUCAS, her son, 9, light brown skin, curly dark brown hair, blue hoodie, jeans, red sneakers. Sweet child voice.
+REFERENCE IMAGES:
+- Image 1: LUCAS, 9, curly dark brown hair, blue hoodie, jeans, red sneakers. Sweet child voice.
+- Image 2: MOTHER, 30s, long straight dark brown hair, pink t-shirt, jeans. Warm voice, also the narrator.
+- Image 3: TEACHER, brown hair in a bun, round black glasses, green cardigan, dark skirt. Kind voice.
+- Image 4: night kitchen, look of shots 1 to 5.
+- Image 5: school playground, look of shot 3.
+- Image 6: golden living room, look and pose of the last shot.
+Keep the same face, hair and clothes in every shot.
 
-Shot 1 (0-4s): Night kitchen, moonlight. The phone buzzes again and again. MOTHER wipes a tear, staring at the screen. Fast push-in on her face. A cold woman's voice message plays from the phone: "Gente, tira esse menino da sala!"
-Shot 2 (4-9s): Extreme close-up on her wet eyes, phone light flickering on her face. A second woman's voice message: "Ele atrapalha todo mundo." MOTHER whispers: "Esse menino... é o meu filho."
-Shot 3 (9-14s): LUCAS stands at the dark kitchen door in his socks, he heard everything. He asks in a tiny voice: "Mãe... eu atrapalho?" The music stops.
-Shot 4 (14-19s): MOTHER runs to him, kneels and holds his face with both hands: "Não, filho. Ninguém te ensinou do seu jeito." One soft piano note.
-Shot 5 (19-24s): She turns the phone face down on the table and opens a notebook beside him, determined. Voice-over: "Eu não respondi o grupo. Eu fui ajudar o meu filho." Music starts to rise.
-Shot 6 (24-32s): Bright morning, upbeat music. Quick cuts on the beat: LUCAS turns a round colorful timer; LUCAS writes, focused, with MOTHER calmly beside him; the timer rings, he jumps rope in the living room, laughing; he runs back to the table by himself. Voice-over: "Dez minutos de foco. Pausa pra pular. E volta!"
-Shot 7 (32-36s): LUCAS closes the notebook and raises both arms: "Terminei, mãe! Sozinho!" MOTHER covers her mouth with emotion.
-Shot 8 (36-39s): The phone buzzes again on the table. MOTHER looks at it, smiles calmly and pushes it away to hug LUCAS. Playful music accent.
-Shot 9 (39-45s): Living room in golden light, MOTHER kneels on the floor with LUCAS in her arms, both look into the camera. She says, warm and direct: "Quer o passo a passo? Comenta FOCO que eu te mando." LUCAS smiles. Hold the final frame.
+Shot 1 (0-4s): Night kitchen. The phone buzzes nonstop. MOTHER wipes a tear, staring at it. Fast push-in on her face. A cold woman's voice message plays: "Gente, tira esse menino da sala!"
+Shot 2 (4-8s): Extreme close-up on her wet eyes. Second voice message: "Ele atrapalha todo mundo." MOTHER whispers: "Esse menino... é o meu filho."
+Shot 3 (8-12s): Quick flashback, cold colors. LUCAS alone on the playground bench, kids pointing and laughing in slow motion, muffled sound. Heartbeat.
+Shot 4 (12-16s): Back to the night. LUCAS at the dark kitchen door, he heard everything: "Mãe... eu atrapalho?" The music stops.
+Shot 5 (16-22s): MOTHER runs, kneels and holds his face: "Não, filho. Ninguém te ensinou do seu jeito." She turns the phone face down. Music starts to rise.
+Shot 6 (22-29s): Bright morning, upbeat music. Quick cuts on the beat: LUCAS turns a round colorful timer; he writes, focused, MOTHER calmly beside him; the timer rings, he jumps rope, laughing; he runs back to the table by himself. MOTHER voice-over: "Dez minutos de foco. Pausa pra pular. E volta!"
+Shot 7 (29-33s): Sunny classroom. LUCAS finishes his work and raises his hand, beaming: "Professora, terminei!" TEACHER opens a proud, surprised smile.
+Shot 8 (33-38s): Same kitchen, now in daylight. The phone buzzes again. MOTHER holds her breath. TEACHER's voice message: "Gente, hoje o Lucas ajudou a turma toda." MOTHER laughs and cries at the same time.
+Shot 9 (38-45s): Golden living room. MOTHER kneels with LUCAS in her arms, both look into the camera. She says, warm and direct: "Quer o passo a passo? Comenta FOCO que eu te mando." LUCAS smiles. Hold the final frame.
 
 The phone screen never shows readable text.
 
