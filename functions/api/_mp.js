@@ -6,12 +6,15 @@ export async function mp(env, path, init = {}) {
 }
 // external_reference = "nf:kit+amigos:uuid" -> ["kit","amigos"]
 export const itensDaRef = ref => { const m = /^nf:([a-z+]+):[\w-]+$/.exec(ref || ""); return m ? m[1].split("+") : null; };
+// chave: segredo devolvido só a quem criou o pagamento (o webhook chama sem ela)
 // Confere no Mercado Pago: aprovado, veio do nosso checkout e o valor pago cobre os itens
-export async function liberados(env, paymentId) {
+export async function liberados(env, paymentId, chave) {
   if (!/^\d{5,20}$/.test(String(paymentId || ""))) return { erro: "invalido" };
   const r = await mp(env, `/v1/payments/${paymentId}`);
   if (r.status >= 500 || r.status === 429) return { erro: "indisponivel" };
   if (!r.ok) return { erro: "nao_encontrado" };
+  if (chave !== undefined && (!r.data.metadata?.chave || r.data.metadata.chave !== chave)) return { erro: "nao_encontrado" };
+  if (["rejected", "cancelled", "refunded", "charged_back"].includes(r.data.status)) return { erro: "recusado" };
   if (r.data.status !== "approved") return { erro: "pendente" };
   const itens = itensDaRef(String(r.data.external_reference || ""));
   if (!itens || !itens.includes("kit")) return { erro: "nao_encontrado" };

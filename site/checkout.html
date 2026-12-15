@@ -2,26 +2,48 @@
 <title>Finalizar compra · NeuroFoco</title><link rel="icon" href="img/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="checkout.css"></head><body>
-<main class="ck">
- <a href="/" class="volta">← voltar</a>
+<header class="ck-topo"><a href="/" class="ck-logo">neuro<span>foco</span></a><a href="/area">Área do cliente</a></header>
+<main class="ck largo">
+ <a href="/" class="volta">← Voltar ao site</a>
  <h1>Falta pouco pra lição virar <em>leve</em></h1>
- <section class="caixa pedido">
-  <img src="img/produtos/01-metodo-neurofoco-tdah.png" alt="">
-  <div><b>Kit NeuroFoco completo</b><small>4 e-books · acesso imediato</small><s data-preco="de">R$ 97,00</s> <strong data-preco="kit">R$ 29,90</strong></div>
- </section>
- <label class="caixa bump" id="bump">
-  <input type="checkbox" id="cbump">
-  <span class="pisca">SIM! Quero adicionar por só <span data-preco="bump">R$ 9,90</span></span>
-  <div class="bl"><img src="img/produtos/05-amigos-e-brincadeiras.png" alt=""><p><b>Amigos & Brincadeiras</b> Histórias sociais, bingo das emoções, cartas de conversa e 5 jogos para seu filho fazer amigos sem medo. <i>Só nesta página.</i></p></div>
- </label>
- <section class="caixa">
-  <label for="email" class="lb">Seu melhor e-mail <small>(pra receber os e-books)</small></label>
-  <input id="email" type="email" inputmode="email" autocomplete="email" placeholder="voce@email.com" required>
-  <div class="total"><span>Total</span><b id="total">R$ 29,90</b></div>
-  <button id="pagar" class="pagar">Pagar com Pix ou cartão →</button>
-  <p class="erro" id="erro" role="alert"></p>
-  <p class="aviso" id="voltou" hidden>O pagamento não foi concluído. Seus dados continuam aqui: é só tentar de novo.</p>
-  <ul class="selos"><li>🔒 Pagamento seguro Mercado Pago</li><li>⚡ Pix libera na hora</li><li>↩️ Garantia de 7 dias</li></ul>
- </section>
+ <div class="grade">
+  <section class="caixa resumo">
+   <small class="olho">Você está levando</small>
+   <div class="res-topo"><h2>Kit NeuroFoco completo</h2><img src="img/produtos/01-metodo-neurofoco-tdah.png" alt=""></div>
+   <ul class="itens"><li>Método NeuroFoco: TDAH</li><li>Aprender do jeito autista</li><li>Kit Imprimível</li><li>Escola Parceira</li><li id="itemBump" hidden>Amigos & Brincadeiras</li></ul>
+   <div class="res-total"><s data-preco="de">R$ 97,00</s><b id="total">R$ 29,90</b><span>pagamento único · download na hora</span></div>
+  </section>
+  <section class="caixa form">
+   <form id="dados" novalidate>
+    <h2>1. Seus dados</h2>
+    <label class="lb" for="nome">Nome completo</label>
+    <input id="nome" type="text" autocomplete="name" maxlength="100">
+    <label class="lb" for="email">E-mail <small>(será o seu login)</small></label>
+    <input id="email" type="email" inputmode="email" autocomplete="email" maxlength="120">
+    <label class="bump" id="bump">
+     <input type="checkbox" id="cbump"><span class="pisca">Adicionar por só <span data-preco="bump">R$ 9,90</span></span>
+     <span class="bl"><img src="img/produtos/05-amigos-e-brincadeiras.png" alt=""><span><b>Amigos & Brincadeiras</b> Histórias sociais, bingo das emoções e 5 jogos para seu filho fazer amigos.</span></span>
+    </label>
+    <button class="pagar" id="continuar">Ir para o pagamento →</button>
+   </form>
+   <div id="pagamento" hidden>
+    <h2>2. Pagamento</h2>
+    <div class="metodos" id="metodos" hidden><button type="button" data-metodo="pix" aria-pressed="true">Pix</button><button type="button" data-metodo="cartao" aria-pressed="false">Cartão</button></div>
+    <div id="viaPix"><p class="sub">O QR Code aparece aqui mesmo e o acesso libera em segundos.</p><button class="pagar" type="button" id="gerarPix">Gerar Pix</button></div>
+    <div id="viaCartao" hidden><div id="brick"></div></div>
+    <button class="link" type="button" id="editar">← Alterar meus dados</button>
+   </div>
+   <div id="pix" hidden>
+    <h2>Pague com Pix</h2>
+    <p class="sub">Abra o app do banco e leia o QR Code, ou use o copia e cola. Total <b id="pixValor"></b>, vale até <b id="pixFim"></b>.</p>
+    <img id="qr" alt="QR Code do Pix" width="240" height="240">
+    <div class="copia"><input id="copiaTxt" type="text" readonly aria-label="Pix copia e cola"><button class="pagar" type="button" id="copiar">Copiar</button></div>
+    <p class="espera" role="status"><i></i><span>Esperando o pagamento. Esta tela atualiza sozinha.</span></p>
+    <button class="link" type="button" id="cancelar">Cancelar e começar de novo</button>
+   </div>
+   <p class="erro" id="erro" role="alert"></p>
+   <small class="seguro">🔒 Pagamento processado pelo Mercado Pago · Garantia de 7 dias</small>
+  </section>
+ </div>
 </main>
 <script src="checkout.js"></script></body></html>
