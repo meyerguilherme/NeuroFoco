@@ -44,11 +44,13 @@ export async function criarReset(env, email, dias = 1) {
 }
 export const senhaValida = s => typeof s === "string" && s.length >= 6 && s.length <= 100;
 
-// E-mail pelo Gmail do dono (Google Apps Script)
+// E-mail transacional pelo Brevo (grátis até 300/dia). Segredos: BREVO_API_KEY e EMAIL_REMETENTE
 export async function enviarEmail(env, para, assunto, corpo) {
-  if (!env.EMAIL_URL) return;
+  if (!env.BREVO_API_KEY || !env.EMAIL_REMETENTE) return false;
   const html = `<div style="font-family:Arial,sans-serif;max-width:520px;margin:auto;color:#1E293B;line-height:1.5">${corpo}
 <p style="color:#64748B;font-size:13px;margin-top:24px">Dúvidas? Fale com a gente no Instagram @neurofoco.aprende</p></div>`;
-  await fetch(env.EMAIL_URL, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ segredo: env.EMAIL_SEGREDO, para, assunto, html }) }).catch(() => {});
+  const r = await fetch("https://api.brevo.com/v3/smtp/email", { method: "POST", headers: { "api-key": env.BREVO_API_KEY, "content-type": "application/json", accept: "application/json" },
+    body: JSON.stringify({ sender: { name: "NeuroFoco", email: env.EMAIL_REMETENTE }, to: [{ email: para }], subject: assunto, htmlContent: html }) }).catch(() => null);
+  return !!r?.ok;
 }
 export const botao = (url, txt) => `<p><a href="${url}" style="display:inline-block;background:#FACC15;color:#0A0F1F;font-weight:800;padding:14px 22px;border-radius:12px;text-decoration:none">${txt}</a></p>`;

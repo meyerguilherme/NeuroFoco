@@ -23,6 +23,11 @@ async function entrar() {
 }
 $('entrar').addEventListener('click', entrar);
 $('senha').addEventListener('keydown', e => { if (e.key === 'Enter') entrar(); });
-$('esqueci').addEventListener('click', () => { $('erro').textContent = 'Chame a gente no Instagram @neurofoco.aprende com o e-mail da compra que liberamos uma nova senha.'; });
+$('esqueci').addEventListener('click', async () => {
+  const email = $('email').value.trim();
+  if (!email) { $('erro').textContent = 'Digite seu e-mail acima e toque de novo em "Esqueci minha senha".'; return; }
+  await post('/api/conta/esqueci', { email });
+  $('erro').textContent = 'Se este e-mail tiver uma compra, enviamos um link para criar uma nova senha (confira o spam). Não chegou? Chame @neurofoco.aprende no Instagram.';
+});
 $('sair').addEventListener('click', async () => { await post('/api/conta/sair', {}); carregar(); });
 carregar();
