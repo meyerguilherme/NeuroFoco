@@ -1,0 +1,19 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Criar senha · NeuroFoco</title><link rel="icon" href="img/favicon.svg"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="checkout.css"></head><body>
+<main class="ck">
+ <h1>Escolha sua <em>senha</em></h1>
+ <div class="caixa">
+  <label class="lb" for="senha">Nova senha <small>(mínimo 6 caracteres)</small></label><input id="senha" type="password" autocomplete="new-password">
+  <button class="pagar" id="salvar" style="margin-top:16px">Salvar e entrar</button>
+  <p class="erro" id="erro" role="alert"></p>
+ </div>
+</main>
+<script>
+const t=new URLSearchParams(location.search).get('t'),b=document.getElementById('salvar'),er=document.getElementById('erro'),s=document.getElementById('senha');
+async function salvar(){er.textContent='';if(s.value.length<6){er.textContent='A senha precisa ter pelo menos 6 caracteres.';return}
+ b.disabled=true;const j=await fetch('/api/conta/redefinir',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({t,senha:s.value})}).then(r=>r.json()).catch(()=>({erro:'Sem conexão.'}));
+ if(j.ok){location.href='/area';return}b.disabled=false;er.textContent=j.erro||'Não foi possível salvar.'}
+b.onclick=salvar;s.onkeydown=e=>{if(e.key==='Enter')salvar()};
+</script></body></html>

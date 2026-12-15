@@ -18,5 +18,18 @@ export async function liberados(env, paymentId) {
   const comBump = itens.includes("amigos");
   const esperado = KIT.unit_price + (comBump ? BUMP.unit_price : 0);
   if (Number(r.data.transaction_amount) + 0.01 < esperado) return { erro: "nao_encontrado" };
-  return { arquivos: [...KIT.arquivos, ...(comBump ? BUMP.arquivos : [])] };
+  return { arquivos: [...KIT.arquivos, ...(comBump ? BUMP.arquivos : [])], email: r.data.metadata?.email || r.data.payer?.email || "" };
+}
+// limite simples por IP e por minuto (KV)
+export async function limite(env, request, nome, max) {
+  const ip = request.headers.get("cf-connecting-ip") || "x", k = `rl:${nome}:${ip}:${Math.floor(Date.now() / 60000)}`;
+  const n = Number(await env.PRODUTOS.get(k)) || 0;
+  if (n >= max) return true;
+  await env.PRODUTOS.put(k, String(n + 1), { expirationTtl: 120 });
+  return false;
+}
+export async function lerJson(request) {
+  const t = await request.text();
+  if (t.length > 2000) return null;
+  try { const j = JSON.parse(t); return j && typeof j === "object" ? j : null; } catch { return null; }
 }

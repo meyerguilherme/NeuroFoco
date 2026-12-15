@@ -22,6 +22,7 @@ async function verificar() {
       const s = document.createElement('span'); s.textContent = 'Baixar PDF ↓'; link.append(s);
       return link;
     }));
+    if (j.semSenha) { document.getElementById('criar').hidden = false; document.getElementById('criarTxt').textContent = 'Seu login é ' + j.email + '. Crie uma senha para entrar na área do cliente quando quiser.'; }
     return;
   }
   if (j.motivo === 'invalido' || j.motivo === 'nao_encontrado') return mostrar('Pagamento não encontrado', 'Confira se abriu o link certo, ou fale com a gente no Instagram.', true);
@@ -31,3 +32,11 @@ async function verificar() {
 }
 document.getElementById('denovo').addEventListener('click', () => { tentativas = 0; mostrar('Conferindo…', 'Só um instante.', false); verificar(); });
 verificar();
+
+document.getElementById('criarBtn').addEventListener('click', async () => {
+  const senha = document.getElementById('novaSenha').value, erro = document.getElementById('criarErro');
+  erro.textContent = '';
+  if (senha.length < 6) { erro.textContent = 'A senha precisa ter pelo menos 6 caracteres.'; return; }
+  const r = await fetch('/api/conta/criar', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ payment_id: pagamentoId, senha }) }).then(r => r.json()).catch(() => ({ erro: 'Sem conexão.' }));
+  if (r.ok) location.href = '/area'; else erro.textContent = r.erro || 'Não foi possível criar a senha.';
+});

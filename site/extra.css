@@ -46,3 +46,5 @@
 .rodape a:not(.btn){color:var(--ceu)}
 @media (min-width:760px){.pilha-kit{height:440px;max-width:620px;margin-inline:auto}.papel{max-width:560px}.fita-hero{width:96px;height:124px;top:-120px}}
 @media (prefers-reduced-motion:reduce){.fita-hero{animation:none}}
+
+.area-link{color:#CBD5E1;font-weight:600;font-size:14px;margin-right:12px;text-decoration:none}

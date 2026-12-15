@@ -1,0 +1,25 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Área do cliente · NeuroFoco</title><link rel="icon" href="img/favicon.svg"><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="checkout.css"></head><body>
+<main class="ck">
+ <a href="/" class="volta">← site</a>
+ <section id="login" hidden>
+  <h1>Área do <em>cliente</em></h1>
+  <div class="caixa">
+   <label class="lb" for="email">E-mail da compra</label><input id="email" type="email" autocomplete="email" inputmode="email">
+   <label class="lb" for="senha" style="margin-top:12px">Senha</label><input id="senha" type="password" autocomplete="current-password">
+   <button class="pagar" id="entrar" style="margin-top:16px">Entrar</button>
+   <p class="erro" id="erro" role="alert"></p>
+   <button class="link" id="esqueci">Esqueci minha senha</button>
+  </div>
+ </section>
+ <section id="painel" hidden>
+  <h1>Seus <em>materiais</em></h1>
+  <p class="sub" id="quem"></p>
+  <div class="caixa" id="lista"></div>
+  <button class="link" id="sair">Sair</button>
+ </section>
+ <p class="sub suporte">Precisa de ajuda? <a href="https://instagram.com/neurofoco.aprende" target="_blank" rel="noopener">@neurofoco.aprende</a></p>
+</main>
+<script src="area.js"></script></body></html>
